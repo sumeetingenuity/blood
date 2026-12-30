@@ -2625,3 +2625,8 @@ test "blood new: reserved device name error distinguishes path, explicit --name,
         assert derived_msg.contains("pass --name PKG")
     }
 }
+
+test "b12812: blood new .gitignore keeps *.lib/ member directories tracked" {
+    let gi = new_gitignore()
+    assert gi.contains("\n*.lib\n!*.lib/\n")
+}
