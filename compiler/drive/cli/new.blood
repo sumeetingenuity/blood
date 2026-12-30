@@ -160,7 +160,7 @@ pub fn new_main_blood(pkg: str) -> str {
 
 /// Generated `.gitignore` content (strictly UTF-8, LF).
 pub fn new_gitignore() -> str {
-    ".blood/\n*.exe\n*.dll\n*.pdb\n*.lib\n*.exp\n*.o\n*.obj\n"
+    ".blood/\n*.exe\n*.dll\n*.pdb\n*.lib\n!*.lib/\n*.exp\n*.o\n*.obj\n"
 }
 
 /// Generated `.gitignore` content for a binary package (strictly UTF-8, LF): appends the
